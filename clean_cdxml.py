@@ -182,7 +182,7 @@ class CDXMLCleanerApp:
                 self.log(f"失败：处理{file_path.name}时出错 -> {str(e)}")
 
         self.log(f"处理完成！共成功清理{success_count} / {total} 个文件。")
-        messagebox.showinfo(f"处理完成！共成功清理{success_count} / {total} 个文件。\n\n保存至{self.output_dir}")
+        messagebox.showinfo("完成", f"处理完成！共成功清理{success_count} / {total} 个文件。\n\n保存至{self.output_dir}")
 
     def log(self, message):
 
